@@ -1,0 +1,534 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T20:06:00Z",
+  "title": "Design System: Chibuzor Moses Uzowuru Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "accent-cobalt": {
+        "role": "primary",
+        "displayName": "Electric Cobalt",
+        "canonical": "oklch(53.9% 0.253 266.8)",
+        "tonalRamp": [
+          "oklch(15% 0.085 266.8)",
+          "oklch(26% 0.145 266.8)",
+          "oklch(38% 0.205 266.8)",
+          "oklch(50% 0.253 266.8)",
+          "oklch(62% 0.215 266.8)",
+          "oklch(74% 0.140 266.8)",
+          "oklch(85% 0.075 266.8)",
+          "oklch(95% 0.025 266.8)"
+        ]
+      },
+      "accent-cobalt-hover": {
+        "role": "primary",
+        "displayName": "Deep Cobalt",
+        "canonical": "oklch(47.2% 0.233 266.4)",
+        "tonalRamp": [
+          "oklch(15% 0.080 266.4)",
+          "oklch(26% 0.135 266.4)",
+          "oklch(38% 0.195 266.4)",
+          "oklch(47.2% 0.233 266.4)",
+          "oklch(60% 0.195 266.4)",
+          "oklch(74% 0.130 266.4)",
+          "oklch(85% 0.070 266.4)",
+          "oklch(95% 0.022 266.4)"
+        ]
+      },
+      "glow-peach": {
+        "role": "secondary",
+        "displayName": "Sunlit Peach",
+        "canonical": "oklch(84.8% 0.093 51.3)",
+        "tonalRamp": [
+          "oklch(15% 0.030 51.3)",
+          "oklch(26% 0.052 51.3)",
+          "oklch(38% 0.072 51.3)",
+          "oklch(50% 0.088 51.3)",
+          "oklch(62% 0.095 51.3)",
+          "oklch(74% 0.095 51.3)",
+          "oklch(84.8% 0.093 51.3)",
+          "oklch(95% 0.032 51.3)"
+        ]
+      },
+      "glow-apricot": {
+        "role": "secondary",
+        "displayName": "Luminous Apricot",
+        "canonical": "oklch(78.3% 0.122 44.3)",
+        "tonalRamp": [
+          "oklch(15% 0.038 44.3)",
+          "oklch(26% 0.065 44.3)",
+          "oklch(38% 0.092 44.3)",
+          "oklch(50% 0.112 44.3)",
+          "oklch(62% 0.122 44.3)",
+          "oklch(74% 0.122 44.3)",
+          "oklch(85% 0.088 44.3)",
+          "oklch(95% 0.030 44.3)"
+        ]
+      },
+      "accent-emerald": {
+        "role": "tertiary",
+        "displayName": "CBK Tax-Free Emerald",
+        "canonical": "oklch(65.2% 0.139 161.4)",
+        "tonalRamp": [
+          "oklch(15% 0.042 161.4)",
+          "oklch(26% 0.070 161.4)",
+          "oklch(38% 0.098 161.4)",
+          "oklch(50% 0.124 161.4)",
+          "oklch(65.2% 0.139 161.4)",
+          "oklch(76% 0.118 161.4)",
+          "oklch(86% 0.078 161.4)",
+          "oklch(95% 0.028 161.4)"
+        ]
+      },
+      "accent-amber": {
+        "role": "tertiary",
+        "displayName": "Stage Caption Amber",
+        "canonical": "oklch(82.1% 0.147 80.7)",
+        "tonalRamp": [
+          "oklch(15% 0.035 80.7)",
+          "oklch(26% 0.058 80.7)",
+          "oklch(38% 0.084 80.7)",
+          "oklch(50% 0.110 80.7)",
+          "oklch(64% 0.134 80.7)",
+          "oklch(74% 0.145 80.7)",
+          "oklch(82.1% 0.147 80.7)",
+          "oklch(95% 0.042 80.7)"
+        ]
+      },
+      "bg-warm": {
+        "role": "neutral",
+        "displayName": "Warm Backlit Paper",
+        "canonical": "oklch(97.4% 0.010 81.8)",
+        "tonalRamp": [
+          "oklch(15% 0.008 81.8)",
+          "oklch(26% 0.010 81.8)",
+          "oklch(38% 0.010 81.8)",
+          "oklch(50% 0.010 81.8)",
+          "oklch(62% 0.010 81.8)",
+          "oklch(74% 0.010 81.8)",
+          "oklch(86% 0.010 81.8)",
+          "oklch(97.4% 0.010 81.8)"
+        ]
+      },
+      "bg-subtle": {
+        "role": "neutral",
+        "displayName": "Pressed Linen",
+        "canonical": "oklch(94.5% 0.015 80.7)",
+        "tonalRamp": [
+          "oklch(15% 0.010 80.7)",
+          "oklch(26% 0.013 80.7)",
+          "oklch(38% 0.015 80.7)",
+          "oklch(50% 0.015 80.7)",
+          "oklch(62% 0.015 80.7)",
+          "oklch(74% 0.015 80.7)",
+          "oklch(86% 0.015 80.7)",
+          "oklch(94.5% 0.015 80.7)"
+        ]
+      },
+      "bg-elevated": {
+        "role": "neutral",
+        "displayName": "Warm Ivory Card",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "oklch(15% 0.000 89.9)",
+          "oklch(26% 0.000 89.9)",
+          "oklch(38% 0.000 89.9)",
+          "oklch(50% 0.000 89.9)",
+          "oklch(62% 0.000 89.9)",
+          "oklch(74% 0.000 89.9)",
+          "oklch(86% 0.000 89.9)",
+          "oklch(98% 0.000 89.9)"
+        ]
+      },
+      "bg-stage": {
+        "role": "neutral",
+        "displayName": "Dark Stage Slate",
+        "canonical": "oklch(21.1% 0.013 248.4)",
+        "tonalRamp": [
+          "oklch(15% 0.012 248.4)",
+          "oklch(21.1% 0.013 248.4)",
+          "oklch(34% 0.013 248.4)",
+          "oklch(48% 0.013 248.4)",
+          "oklch(62% 0.013 248.4)",
+          "oklch(74% 0.012 248.4)",
+          "oklch(85% 0.010 248.4)",
+          "oklch(95% 0.006 248.4)"
+        ]
+      },
+      "bg-stage-well": {
+        "role": "neutral",
+        "displayName": "Deep Stage Well",
+        "canonical": "oklch(18.8% 0.013 248.5)",
+        "tonalRamp": [
+          "oklch(15% 0.012 248.5)",
+          "oklch(18.8% 0.013 248.5)",
+          "oklch(32% 0.013 248.5)",
+          "oklch(46% 0.013 248.5)",
+          "oklch(60% 0.013 248.5)",
+          "oklch(73% 0.012 248.5)",
+          "oklch(85% 0.010 248.5)",
+          "oklch(95% 0.006 248.5)"
+        ]
+      },
+      "bg-stage-panel": {
+        "role": "neutral",
+        "displayName": "Stage Inner Panel",
+        "canonical": "oklch(24.9% 0.018 252.0)",
+        "tonalRamp": [
+          "oklch(15% 0.015 252.0)",
+          "oklch(24.9% 0.018 252.0)",
+          "oklch(38% 0.018 252.0)",
+          "oklch(50% 0.018 252.0)",
+          "oklch(62% 0.018 252.0)",
+          "oklch(74% 0.016 252.0)",
+          "oklch(85% 0.012 252.0)",
+          "oklch(95% 0.007 252.0)"
+        ]
+      },
+      "bg-stage-raised": {
+        "role": "neutral",
+        "displayName": "Stage Raised Control",
+        "canonical": "oklch(28.5% 0.022 251.3)",
+        "tonalRamp": [
+          "oklch(15% 0.016 251.3)",
+          "oklch(28.5% 0.022 251.3)",
+          "oklch(40% 0.022 251.3)",
+          "oklch(52% 0.022 251.3)",
+          "oklch(64% 0.020 251.3)",
+          "oklch(75% 0.018 251.3)",
+          "oklch(86% 0.013 251.3)",
+          "oklch(95% 0.008 251.3)"
+        ]
+      },
+      "ink-primary": {
+        "role": "neutral",
+        "displayName": "Crisp Charcoal Ink",
+        "canonical": "oklch(20.2% 0.005 67.5)",
+        "tonalRamp": [
+          "oklch(15% 0.005 67.5)",
+          "oklch(20.2% 0.005 67.5)",
+          "oklch(36% 0.005 67.5)",
+          "oklch(50% 0.005 67.5)",
+          "oklch(62% 0.005 67.5)",
+          "oklch(74% 0.005 67.5)",
+          "oklch(85% 0.005 67.5)",
+          "oklch(95% 0.004 67.5)"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Muted Stone",
+        "canonical": "oklch(46.0% 0.009 61.3)",
+        "tonalRamp": [
+          "oklch(15% 0.007 61.3)",
+          "oklch(26% 0.008 61.3)",
+          "oklch(38% 0.009 61.3)",
+          "oklch(46.0% 0.009 61.3)",
+          "oklch(62% 0.009 61.3)",
+          "oklch(74% 0.009 61.3)",
+          "oklch(85% 0.008 61.3)",
+          "oklch(95% 0.005 61.3)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Warm Pewter",
+        "canonical": "oklch(52.1% 0.012 67.6)",
+        "tonalRamp": [
+          "oklch(15% 0.009 67.6)",
+          "oklch(26% 0.010 67.6)",
+          "oklch(38% 0.012 67.6)",
+          "oklch(52.1% 0.012 67.6)",
+          "oklch(64% 0.012 67.6)",
+          "oklch(75% 0.011 67.6)",
+          "oklch(86% 0.009 67.6)",
+          "oklch(95% 0.006 67.6)"
+        ]
+      },
+      "ink-on-dark": {
+        "role": "neutral",
+        "displayName": "Paper on Dark",
+        "canonical": "oklch(97.4% 0.010 81.8)",
+        "tonalRamp": [
+          "oklch(15% 0.008 81.8)",
+          "oklch(26% 0.010 81.8)",
+          "oklch(38% 0.010 81.8)",
+          "oklch(50% 0.010 81.8)",
+          "oklch(62% 0.010 81.8)",
+          "oklch(74% 0.010 81.8)",
+          "oklch(86% 0.010 81.8)",
+          "oklch(97.4% 0.010 81.8)"
+        ]
+      },
+      "ink-on-dark-muted": {
+        "role": "neutral",
+        "displayName": "Stage Cool Slate",
+        "canonical": "oklch(75.2% 0.018 248.1)",
+        "tonalRamp": [
+          "oklch(15% 0.014 248.1)",
+          "oklch(26% 0.016 248.1)",
+          "oklch(38% 0.018 248.1)",
+          "oklch(50% 0.018 248.1)",
+          "oklch(62% 0.018 248.1)",
+          "oklch(75.2% 0.018 248.1)",
+          "oklch(86% 0.014 248.1)",
+          "oklch(95% 0.008 248.1)"
+        ]
+      },
+      "border-warm": {
+        "role": "neutral",
+        "displayName": "Hairline Warm Border",
+        "canonical": "oklch(20.2% 0.005 67.5 / 0.11)",
+        "tonalRamp": [
+          "oklch(15% 0.005 67.5 / 0.11)",
+          "oklch(26% 0.005 67.5 / 0.11)",
+          "oklch(38% 0.005 67.5 / 0.11)",
+          "oklch(50% 0.005 67.5 / 0.11)",
+          "oklch(62% 0.005 67.5 / 0.11)",
+          "oklch(74% 0.005 67.5 / 0.11)",
+          "oklch(85% 0.005 67.5 / 0.11)",
+          "oklch(95% 0.004 67.5 / 0.11)"
+        ]
+      },
+      "border-warm-strong": {
+        "role": "neutral",
+        "displayName": "Defined Warm Border",
+        "canonical": "oklch(20.2% 0.005 67.5 / 0.2)",
+        "tonalRamp": [
+          "oklch(15% 0.005 67.5 / 0.2)",
+          "oklch(26% 0.005 67.5 / 0.2)",
+          "oklch(38% 0.005 67.5 / 0.2)",
+          "oklch(50% 0.005 67.5 / 0.2)",
+          "oklch(62% 0.005 67.5 / 0.2)",
+          "oklch(74% 0.005 67.5 / 0.2)",
+          "oklch(85% 0.005 67.5 / 0.2)",
+          "oklch(95% 0.004 67.5 / 0.2)"
+        ]
+      },
+      "border-dark": {
+        "role": "neutral",
+        "displayName": "Stage Hairline Border",
+        "canonical": "oklch(97.4% 0.010 81.8 / 0.12)",
+        "tonalRamp": [
+          "oklch(15% 0.008 81.8 / 0.12)",
+          "oklch(26% 0.010 81.8 / 0.12)",
+          "oklch(38% 0.010 81.8 / 0.12)",
+          "oklch(50% 0.010 81.8 / 0.12)",
+          "oklch(62% 0.010 81.8 / 0.12)",
+          "oklch(74% 0.010 81.8 / 0.12)",
+          "oklch(86% 0.010 81.8 / 0.12)",
+          "oklch(97.4% 0.010 81.8 / 0.12)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero h1 headline, monumental split-letter Work interlude, and closing footer invitation."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Major section and case-study h2 headers (Yajayo, Remotion Stage, Disciplines, About)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Hero preview window titles, dark-stage KPI outputs, discipline h3 headings, and dossier headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Editorial lead paragraphs, discipline descriptions, and case-study dossiers constrained to 56ch–62ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Normal-case pill buttons, desktop navigation links, stage discipline tabs, metadata rows, and captions."
+      },
+      "mono-data": {
+        "displayName": "Mono Data",
+        "purpose": "Tabular figures strictly for KES currency, CBK bond codes and ISINs, SMPTE timecodes, frame counters, formulas, skill slugs, and filenames."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-studio",
+        "value": "0 24px 60px rgba(24, 22, 20, 0.09), 0 4px 16px rgba(24, 22, 20, 0.04)",
+        "purpose": "Resting elevation for hero preview windows, interactive showcase stages, proof-sheet media cards, and the mobile navigation drawer."
+      },
+      {
+        "name": "shadow-studio-hover",
+        "value": "0 32px 72px rgba(24, 22, 20, 0.14), 0 8px 20px rgba(24, 22, 20, 0.06)",
+        "purpose": "Lifted hover state on clickable hero preview windows paired with a -4px vertical translation."
+      },
+      {
+        "name": "shadow-pill",
+        "value": "0 12px 28px rgba(46, 84, 254, 0.28)",
+        "purpose": "Ambient Electric Cobalt glow reserved for the hero kinetic keyword pill and closing footer primary CTA."
+      },
+      {
+        "name": "media-frame-lift",
+        "value": "0 18px 40px rgba(24, 22, 20, 0.16)",
+        "purpose": "Grounding shadow beneath the embedded 9:16 Remotion Stage launch video frame inside its Warm Ivory card."
+      },
+      {
+        "name": "studio-vignette",
+        "value": "inset 0 0 96px rgba(249, 158, 118, 0.24), inset 0 0 28px rgba(255, 188, 149, 0.16)",
+        "purpose": "Fixed full-viewport backlit apricot-and-peach perimeter frame."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Primary deceleration curve for interactive colors, transforms, hover lifts, and slider thumb scaling."
+      },
+      {
+        "name": "duration-color",
+        "value": "200ms",
+        "purpose": "Color, background, border, and opacity transitions on buttons, links, inputs, and selects."
+      },
+      {
+        "name": "duration-transform",
+        "value": "260ms",
+        "purpose": "Transform and box-shadow transitions on elevated cards and interactive pills."
+      },
+      {
+        "name": "duration-slider-thumb",
+        "value": "180ms",
+        "purpose": "Snappy scale feedback (1.14x) on studio-slider range thumbs."
+      },
+      {
+        "name": "lenis-scroll",
+        "value": "duration: 1.05s, touchMultiplier: 1.5",
+        "purpose": "Smooth continuous-scroll inertia synchronized to GSAP ScrollTrigger; bypassed when prefers-reduced-motion: reduce is active."
+      },
+      {
+        "name": "work-curtain-scrub",
+        "value": "y: 26px -> 0px, letterSpacing: 0.18em -> -0.055em, stagger: 0.06s, scrub: 0.7, ease: expo.out",
+        "purpose": "Scroll-linked split-letter kinetic cohesion for the monumental Work interlude."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "container-editorial", "value": "1220px" },
+      { "name": "container-showcase", "value": "1260px" },
+      { "name": "container-header", "value": "1340px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Cobalt Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary Electric Cobalt pill CTA used for Visit yajayo.com, stage playback controls, and Start a conversation.",
+      "html": "<a href=\"#yajayo\" class=\"ds-btn-primary\"><span>Visit yajayo.com</span><svg class=\"ds-btn-icon\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 20px; border-radius: 9999px; border: none; background: var(--accent-cobalt, #2e54fe); color: var(--bg-elevated, #ffffff); font-family: var(--font-body, 'Figtree', system-ui, sans-serif); font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer; box-shadow: var(--shadow-pill, 0 12px 28px rgba(46, 84, 254, 0.28)); transition: background-color 200ms cubic-bezier(0.16, 1, 0.3, 1), transform 260ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover { background: var(--accent-cobalt-hover, #2142db); transform: translateY(-1px); } .ds-btn-primary:active { transform: scale(0.98); } .ds-btn-primary:focus-visible { outline: 2.5px solid var(--accent-cobalt, #2e54fe); outline-offset: 3px; } .ds-btn-icon { width: 16px; height: 16px; transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover .ds-btn-icon { transform: translate(2px, -2px); }"
+    },
+    {
+      "name": "Kinetic Keyword Pill",
+      "kind": "custom",
+      "refersTo": "hero-keyword-pill",
+      "description": "Tilted Electric Cobalt display pill embedded inline in the hero h1 that cycles engineering focus states on click.",
+      "html": "<button type=\"button\" class=\"ds-hero-pill\" aria-label=\"Interactive keyword: click. Activate to cycle engineering focus.\">click</button>",
+      "css": ".ds-hero-pill { display: inline-flex; align-items: center; justify-content: center; padding: 4px 28px 10px; border-radius: 9999px; border: none; background: var(--accent-cobalt, #2e54fe); color: #ffffff; font-family: var(--font-display, 'Bricolage Grotesque', system-ui, sans-serif); font-size: clamp(2.1rem, 4.5vw, 3.6rem); font-weight: 700; line-height: 0.95; letter-spacing: -0.04em; cursor: pointer; transform: rotate(-2deg); box-shadow: var(--shadow-pill, 0 12px 28px rgba(46, 84, 254, 0.28)); transition: background-color 200ms cubic-bezier(0.16, 1, 0.3, 1), transform 260ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-hero-pill:hover { background: var(--accent-cobalt-hover, #2142db); transform: rotate(-2deg) scale(1.03); } .ds-hero-pill:active { transform: rotate(-2deg) scale(0.98); } .ds-hero-pill:focus-visible { outline: 2.5px solid var(--accent-cobalt, #2e54fe); outline-offset: 4px; }"
+    },
+    {
+      "name": "Copy Email Pill",
+      "kind": "nav",
+      "refersTo": "copy-email-pill",
+      "description": "One-click header clipboard pill pairing the contact email with an inner Charcoal Ink Copy badge.",
+      "html": "<button type=\"button\" class=\"ds-copy-pill\" aria-label=\"Copy uzowurumauritius@gmail.com to clipboard\"><span class=\"ds-copy-pill-address\">uzowurumauritius@gmail.com</span><span class=\"ds-copy-pill-badge\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/></svg><span>Copy</span></span></button>",
+      "css": ".ds-copy-pill { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 16px; border-radius: 9999px; border: 1px solid var(--border-warm, rgba(24, 22, 20, 0.11)); background: rgba(250, 246, 239, 0.85); backdrop-filter: blur(4px); color: var(--ink-primary, #181614); font-family: var(--font-body, 'Figtree', system-ui, sans-serif); font-size: 14px; font-weight: 500; cursor: pointer; transition: background-color 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-copy-pill:hover { background: var(--bg-elevated, #ffffff); border-color: var(--border-warm-strong, rgba(24, 22, 20, 0.2)); } .ds-copy-pill:focus-visible { outline: 2.5px solid var(--accent-cobalt, #2e54fe); outline-offset: 3px; } .ds-copy-pill-address { max-width: 215px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .ds-copy-pill-badge { display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 9999px; background: var(--ink-primary, #181614); color: var(--bg-warm, #faf6ef); font-size: 12px; font-weight: 600; }"
+    },
+    {
+      "name": "Dark Stage Preview Window",
+      "kind": "card",
+      "refersTo": "preview-window-dark",
+      "description": "Elevated Dark Stage Slate hero card linking into the live Yajayo case study with studio lift on hover.",
+      "html": "<button type=\"button\" class=\"ds-window-dark\"><div class=\"ds-window-meta\"><span>yajayo.com · Live Web App</span><svg class=\"ds-window-arrow\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></div><div class=\"ds-window-body\"><div class=\"ds-window-title\">Yajayo</div><p class=\"ds-window-desc\">Kenya-first wealth tracking, CBK bond net-yield math, and household projections.</p></div></button>",
+      "css": ".ds-window-dark { display: flex; flex-direction: column; justify-content: space-between; width: 100%; max-width: 460px; min-height: 212px; padding: 28px; border: none; border-radius: 24px; background: var(--bg-stage, #14191e); color: var(--ink-on-dark, #faf6ef); text-align: left; cursor: pointer; box-shadow: var(--shadow-studio, 0 24px 60px rgba(24, 22, 20, 0.09), 0 4px 16px rgba(24, 22, 20, 0.04)); transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-window-dark:hover { transform: translateY(-4px); box-shadow: var(--shadow-studio-hover, 0 32px 72px rgba(24, 22, 20, 0.14), 0 8px 20px rgba(24, 22, 20, 0.06)); } .ds-window-dark:focus-visible { outline: 2.5px solid var(--accent-cobalt, #2e54fe); outline-offset: 3px; } .ds-window-meta { display: flex; align-items: center; justify-content: space-between; width: 100%; font-family: var(--font-body, 'Figtree', system-ui, sans-serif); font-size: 13px; font-weight: 500; color: var(--ink-on-dark-muted, #a6b0ba); } .ds-window-arrow { transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), color 200ms ease; } .ds-window-dark:hover .ds-window-arrow { transform: translate(2px, -2px); color: #ffffff; } .ds-window-body { margin-top: 32px; } .ds-window-title { font-family: var(--font-display, 'Bricolage Grotesque', system-ui, sans-serif); font-size: 31px; font-weight: 700; letter-spacing: -0.03em; color: #ffffff; } .ds-window-desc { margin: 6px 0 0; font-family: var(--font-body, 'Figtree', system-ui, sans-serif); font-size: 15px; line-height: 1.45; color: var(--ink-on-dark-muted, #a6b0ba); }"
+    },
+    {
+      "name": "Warm Ivory Preview Window",
+      "kind": "card",
+      "refersTo": "preview-window-ivory",
+      "description": "Elevated Warm Ivory hero card with a 1px hairline border linking into the open-source Remotion Stage study.",
+      "html": "<button type=\"button\" class=\"ds-window-ivory\"><div class=\"ds-ivory-meta\"><span>Open Source · MIT · 8 AI Skills</span><svg class=\"ds-ivory-arrow\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></div><div class=\"ds-ivory-body\"><div class=\"ds-ivory-title\">Remotion Stage</div><p class=\"ds-ivory-desc\">Frame-synced 1080p Remotion animated explainers across code, math, and physics.</p></div></button>",
+      "css": ".ds-window-ivory { display: flex; flex-direction: column; justify-content: space-between; width: 100%; max-width: 460px; min-height: 212px; padding: 28px; border-radius: 24px; border: 1px solid var(--border-warm, rgba(24, 22, 20, 0.11)); background: var(--bg-elevated, #ffffff); color: var(--ink-primary, #181614); text-align: left; cursor: pointer; box-shadow: var(--shadow-studio, 0 24px 60px rgba(24, 22, 20, 0.09), 0 4px 16px rgba(24, 22, 20, 0.04)); transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-window-ivory:hover { transform: translateY(-4px); box-shadow: var(--shadow-studio-hover, 0 32px 72px rgba(24, 22, 20, 0.14), 0 8px 20px rgba(24, 22, 20, 0.06)); } .ds-window-ivory:focus-visible { outline: 2.5px solid var(--accent-cobalt, #2e54fe); outline-offset: 3px; } .ds-ivory-meta { display: flex; align-items: center; justify-content: space-between; width: 100%; font-family: var(--font-body, 'Figtree', system-ui, sans-serif); font-size: 13px; font-weight: 500; color: var(--ink-secondary, #5c5753); } .ds-ivory-arrow { transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), color 200ms ease; } .ds-window-ivory:hover .ds-ivory-arrow { transform: translate(2px, -2px); color: var(--accent-cobalt, #2e54fe); } .ds-ivory-body { margin-top: 32px; } .ds-ivory-title { font-family: var(--font-display, 'Bricolage Grotesque', system-ui, sans-serif); font-size: 31px; font-weight: 700; letter-spacing: -0.03em; color: var(--ink-primary, #181614); } .ds-ivory-desc { margin: 6px 0 0; font-family: var(--font-body, 'Figtree', system-ui, sans-serif); font-size: 15px; line-height: 1.45; color: var(--ink-secondary, #5c5753); }"
+    },
+    {
+      "name": "Stage Discipline Tab",
+      "kind": "chip",
+      "refersTo": "stage-tab",
+      "description": "Dark-stage pill tab switcher for selecting between the 8 STEM explainer disciplines in Remotion Stage.",
+      "html": "<div class=\"ds-tab-strip\" role=\"tablist\" aria-label=\"Remotion Stage STEM disciplines\"><button type=\"button\" role=\"tab\" aria-selected=\"true\" class=\"ds-stage-tab ds-stage-tab-active\">Code</button><button type=\"button\" role=\"tab\" aria-selected=\"false\" class=\"ds-stage-tab\">Mathematics</button><button type=\"button\" role=\"tab\" aria-selected=\"false\" class=\"ds-stage-tab\">Physics</button></div>",
+      "css": ".ds-tab-strip { display: inline-flex; flex-wrap: wrap; gap: 8px; padding: 14px; border-radius: 16px; background: var(--bg-stage, #14191e); } .ds-stage-tab { min-height: 38px; padding: 8px 14px; border: none; border-radius: 9999px; background: var(--bg-stage-panel, #1b222a); color: var(--ink-on-dark-muted, #a6b0ba); font-family: var(--font-body, 'Figtree', system-ui, sans-serif); font-size: 13px; font-weight: 600; cursor: pointer; transition: background-color 200ms cubic-bezier(0.16, 1, 0.3, 1), color 200ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-stage-tab:hover { background: var(--bg-stage-raised, #222b35); color: #ffffff; } .ds-stage-tab:focus-visible { outline: 2.5px solid var(--accent-cobalt, #2e54fe); outline-offset: 3px; } .ds-stage-tab-active, .ds-stage-tab-active:hover { background: var(--accent-cobalt, #2e54fe); color: #ffffff; }"
+    },
+    {
+      "name": "Interactive Slider Control",
+      "kind": "input",
+      "refersTo": "stage-slider",
+      "description": "Accessible dark-stage range scrubber with Warm Backlit Paper thumb, Electric Cobalt ring, and tabular JetBrains Mono readout.",
+      "html": "<div class=\"ds-slider-wrap\"><div class=\"ds-slider-header\"><label for=\"ds-slider-demo\" class=\"ds-slider-label\">Allocation Principal</label><span class=\"ds-slider-value\">KES 1,200,000</span></div><input id=\"ds-slider-demo\" type=\"range\" min=\"250000\" max=\"5000000\" step=\"50000\" value=\"1200000\" class=\"ds-slider-input\" /><div class=\"ds-slider-bounds\"><span>KES 250,000</span><span>KES 5,000,000</span></div></div>",
+      "css": ".ds-slider-wrap { width: 100%; max-width: 380px; padding: 18px 20px; border-radius: 16px; background: var(--bg-stage, #14191e); border: 1px solid var(--border-dark, rgba(250, 246, 239, 0.12)); } .ds-slider-header { display: flex; align-items: center; justify-content: space-between; font-size: 13px; } .ds-slider-label { font-family: var(--font-body, 'Figtree', system-ui, sans-serif); font-weight: 500; color: var(--ink-on-dark-muted, #a6b0ba); } .ds-slider-value { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-variant-numeric: tabular-nums; font-weight: 600; color: #ffffff; } .ds-slider-input { -webkit-appearance: none; appearance: none; width: 100%; height: 6px; margin-top: 10px; border-radius: 9999px; background: rgba(250, 246, 239, 0.16); cursor: pointer; } .ds-slider-input::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 20px; height: 20px; border-radius: 9999px; background: var(--bg-warm, #faf6ef); border: 3px solid var(--accent-cobalt, #2e54fe); box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35); transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-slider-input::-webkit-slider-thumb:hover { transform: scale(1.14); } .ds-slider-input::-moz-range-thumb { width: 20px; height: 20px; border-radius: 9999px; background: var(--bg-warm, #faf6ef); border: 3px solid var(--accent-cobalt, #2e54fe); box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35); } .ds-slider-input:focus-visible { outline: 2.5px solid var(--accent-cobalt, #2e54fe); outline-offset: 4px; } .ds-slider-bounds { display: flex; justify-content: space-between; margin-top: 6px; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-variant-numeric: tabular-nums; font-size: 11px; color: var(--ink-on-dark-muted, #a6b0ba); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Luminous Studio Reel",
+    "overview": "This design system stages engineering craft the way a sunlit design studio screens a flagship reel: warm, backlit paper frames the editorial argument, while recessed dark-slate viewports hold live, playable software instrumentation. Every decision favors tactile proof over decoration — founders and product teams arrive in an unmistakable warm atmosphere, touch live financial math and frame-synced SVG playback within seconds, and reach direct contact without friction.\n\nThe visual balance pairs generous editorial breathing room with high-precision technical containment. Narrative sections sit flat on Warm Backlit Paper separated only by crisp hairline rules and bold optical display type, whereas interactive sandboxes and product captures rise off the canvas in deep charcoal-slate or pure warm-ivory windows. Electric Cobalt cuts across the warm field as a disciplined signal reserved exclusively for live controls, focus, and active states.\n\nWe explicitly reject generic dark-mode developer grids, neon-purple AI cliché gradients, uppercase eyebrow kickers, decorative badge clouds, and static screenshot galleries that hide how the software actually works.",
+    "keyCharacteristics": [
+      "Warm backlit studio paper bathed in a fixed apricot-and-peach perimeter vignette and soft hero/footer radial glows.",
+      "Dual-temperature architecture: flat editorial prose on warm paper contrasting sharply against recessed dark-slate interactive software stages.",
+      "Monumental, tightly tracked `Bricolage Grotesque` headlines paired with calm `Figtree` prose and strictly tabular `JetBrains Mono` data readouts.",
+      "Electric Cobalt held in reserve so every interactive handle, progress bar, focus ring, and active tab reads immediately.",
+      "Concentric rounded stage containers paired with full-pill interactive controls and `expo-out` kinetic choreography that honors `prefers-reduced-motion`."
+    ],
+    "rules": [
+      {
+        "name": "The Cobalt Reservation Rule",
+        "body": "Electric Cobalt is reserved strictly for active interactive controls, live selection states, keyboard focus rings, the hero kinetic pill, the 3px scroll progress bar, and the single accent glyph (`o`) in the `W o r k` interlude — never as a large section background or decorative flourish. Its rarity is what makes every interactive handle unmistakable.",
+        "section": "colors"
+      },
+      {
+        "name": "The Dual-Temperature Stage Rule",
+        "body": "Editorial narrative lives on Warm Backlit Paper framed by Sunlit Peach and Luminous Apricot perimeter warmth; live software sandboxes and product viewports live inside Dark Stage Slate wells. Never invert editorial prose onto a full-page dark mode, and never flatten live interactive instrumentation onto bare unframed paper.",
+        "section": "colors"
+      },
+      {
+        "name": "The Data-Only Monospace Rule",
+        "body": "JetBrains Mono with tabular numerals (`font-variant-numeric: tabular-nums`) is used exclusively for real quantitative readouts, currency values (`KES`), CBK bond codes and ISINs, frame counters, SMPTE timecodes, formulas, skill slugs, and filenames — never for body prose, headings, or decorative badges.",
+        "section": "typography"
+      },
+      {
+        "name": "The Zero-Kicker Rule",
+        "body": "Sections, case studies, and cards open directly with their `Bricolage Grotesque` heading — never with uppercase tracked eyebrow labels, micro-kickers, or pill category tags stacked above headlines. Hierarchy is carried by scale contrast, optical weight, and generous whitespace.",
+        "section": "typography"
+      },
+      {
+        "name": "The Single-Focal Studio Shadow Rule",
+        "body": "Editorial text bands and discipline rows stay flat on the warm paper plane, separated only by 1px hairline borders; multi-layered studio shadows (`--shadow-studio`) are reserved for elevated interactive windows, proof-sheet media frames, and floating drawers, deepening smoothly on hover (`--shadow-studio-hover`).",
+        "section": "elevation"
+      },
+      {
+        "name": "The Pill-for-Action, Nested-Radius-for-Stage Rule",
+        "body": "Single-line interactive controls — buttons, discipline tabs, switches, email copy pills, slider tracks, and the hero kinetic word — take a full pill silhouette (`9999px`), while multi-line selectable tiles and structural containers follow a concentric nesting ladder (`28px` outer showcase → `24px` preview window → `16px` inner panel or selectable bond tile → `12px` caption bar or drawer row).",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do keep the page grounded on Warm Backlit Paper (`#faf6ef`) with the subtle apricot-and-peach studio glow, reserving Dark Stage Slate (`#14191e`) strictly for interactive product viewports and embedded software stages.",
+      "Do follow **The Cobalt Reservation Rule**: limit Electric Cobalt (`#2e54fe`) to active controls, focus states, live indicators, and the single `o` accent in `W o r k`.",
+      "Do open every section, case study, and card directly with its `Bricolage Grotesque` heading per **The Zero-Kicker Rule**.",
+      "Do set every currency figure (`KES`), bond code, ISIN, yield percentage, frame count, timecode, formula, and code identifier in `JetBrains Mono` with `tabular-nums` per **The Data-Only Monospace Rule**.",
+      "Do maintain `44px` minimum touch targets on primary navigation, buttons, and media controls, with visible `2.5px` Electric Cobalt `:focus-visible` rings and full `prefers-reduced-motion` fallbacks.",
+      "Do preserve the concentric corner radius ladder (`28px` showcase → `24px` preview window → `16px` nested panel → `12px` caption bar → `9999px` action pills)."
+    ],
+    "donts": [
+      "Don't add uppercase tracked eyebrow kickers, micro-labels, or decorative category pills above headings.",
+      "Don't invert the portfolio into a full-page dark theme or flood editorial sections with Electric Cobalt backgrounds.",
+      "Don't use `JetBrains Mono` for paragraphs, section headings, or stylistic \"developer aesthetic\" flavor text.",
+      "Don't apply drop shadows to flat editorial bands, discipline rows, or principle grids — let hairline `1px` warm borders and whitespace carry structure.",
+      "Don't use hard offset shadows, raw glyph/emoji icons, or unverified metrics, testimonials, or filler project cards.",
+      "Don't crop native aspect ratios on product captures or hide live software mechanisms behind static-only mockups when an interactive control can prove the engineering directly."
+    ]
+  }
+}
