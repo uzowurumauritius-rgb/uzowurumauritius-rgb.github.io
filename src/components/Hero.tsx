@@ -93,10 +93,10 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
       if (videoScrollWrapRef.current) {
         gsap.fromTo(
           videoScrollWrapRef.current,
-          { yPercent: 0, scale: 1.02 },
+          { yPercent: 0, scale: 1 },
           {
-            yPercent: 10,
-            scale: 1.1,
+            yPercent: 7,
+            scale: 1.05,
             ease: 'none',
             scrollTrigger: {
               trigger: section,
@@ -117,7 +117,7 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
 
     const applyTransforms = (nx: number, ny: number) => {
       if (videoPlaneRef.current) {
-        videoPlaneRef.current.style.transform = `translate3d(${(-nx * 18).toFixed(2)}px, ${(-ny * 12).toFixed(2)}px, 0) rotateX(${(ny * 2.2).toFixed(2)}deg) rotateY(${(-nx * 2.8).toFixed(2)}deg) scale(1.06)`;
+        videoPlaneRef.current.style.transform = `translate3d(${(-nx * 14).toFixed(2)}px, ${(-ny * 8).toFixed(2)}px, 0) rotateX(${(ny * 2.2).toFixed(2)}deg) rotateY(${(-nx * 3.0).toFixed(2)}deg) scale(1.02)`;
       }
       if (floorPlaneRef.current) {
         floorPlaneRef.current.style.transform = `perspective(900px) rotateX(68deg) translate3d(${(-nx * 10).toFixed(2)}px, 0, 0)`;
@@ -215,13 +215,20 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
       aria-label="Introduction"
       className="hero-3d-stage relative flex min-h-[100svh] flex-col justify-between overflow-hidden px-5 pb-8 pt-24 sm:px-8 lg:px-12"
     >
-      {/* Plane 0: Recessed 3D Video Studio Backdrop */}
+      {/* Plane 0: Dual-Layer Recessed 3D Video Studio Backdrop */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+        <img
+          src="/media/hero-studio-poster.webp"
+          alt=""
+          aria-hidden="true"
+          className="hero-ambient-blur absolute inset-0 hidden h-full w-full object-cover lg:block"
+        />
+
         <div ref={videoScrollWrapRef} className="absolute inset-0">
           <div
             ref={videoPlaneRef}
-            className="hero-3d-plane absolute -inset-[6%]"
-            style={{ transform: 'scale(1.06)' }}
+            className="hero-3d-plane hero-video-feather absolute inset-0 lg:inset-y-0 lg:left-auto lg:right-[2%] lg:flex lg:items-center lg:justify-end xl:right-[4%] 2xl:right-[6%]"
+            style={{ transform: 'scale(1.02)' }}
           >
             <video
               ref={videoRef}
@@ -235,7 +242,7 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
               tabIndex={-1}
               onPlay={() => setIsPlaying(true)}
               onPause={() => setIsPlaying(false)}
-              className="hero-bg-video h-full w-full object-cover object-[50%_10%]"
+              className="hero-bg-video h-full w-full object-cover object-center lg:h-[96%] lg:w-auto lg:max-w-none lg:object-contain"
             />
           </div>
         </div>
@@ -251,9 +258,12 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
       </div>
 
       {/* Plane 1 & 2: Floating Foreground Editorial Type & Interactive 3D Cards */}
-      <div className="relative z-10 mx-auto flex w-full max-w-[1220px] flex-1 flex-col items-center justify-center py-6 text-center md:py-8">
-        <div ref={headlinePlaneRef} className="hero-3d-plane flex flex-col items-center">
-          <h1 className="font-display max-w-[1040px] text-[clamp(2.55rem,6.3vw,5.65rem)] font-extrabold leading-[0.95] tracking-[-0.04em] text-[var(--ink-primary)]">
+      <div className="relative z-10 mx-auto flex w-full max-w-[1280px] flex-1 flex-col items-center justify-center py-6 text-center md:py-8 lg:items-start lg:text-left">
+        <div
+          ref={headlinePlaneRef}
+          className="hero-3d-plane flex flex-col items-center lg:max-w-[700px] lg:items-start xl:max-w-[760px]"
+        >
+          <h1 className="font-display max-w-[1040px] text-[clamp(2.45rem,5.2vw,5.05rem)] font-extrabold leading-[0.95] tracking-[-0.04em] text-[var(--ink-primary)]">
             Engineering products teams{' '}
             <button
               type="button"
@@ -267,7 +277,7 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
             and trust
           </h1>
 
-          <p className="mt-6 max-w-[610px] text-[17px] leading-[1.55] text-[var(--ink-primary)]/80 sm:text-[20px]">
+          <p className="mt-6 max-w-[540px] text-[17px] leading-[1.55] text-[var(--ink-primary)]/80 sm:text-[20px]">
             {PROFILE.role}. Two deep, real-world systems — Kenyan wealth infrastructure and
             open-source AI video synthesis.
           </p>
@@ -283,7 +293,7 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
         </div>
 
         <div
-          className="mt-10 grid w-full max-w-[950px] grid-cols-1 gap-5 md:mt-12 md:grid-cols-2 md:gap-7"
+          className="mt-9 grid w-full max-w-[740px] grid-cols-1 gap-5 sm:grid-cols-2 md:mt-10 md:gap-6 xl:max-w-[780px]"
           style={{ perspective: '1100px' } as CSSProperties}
         >
           <button
