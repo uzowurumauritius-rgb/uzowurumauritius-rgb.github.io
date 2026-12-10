@@ -123,7 +123,7 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
         floorPlaneRef.current.style.transform = `perspective(900px) rotateX(68deg) translate3d(${(-nx * 10).toFixed(2)}px, 0, 0)`;
       }
       if (headlinePlaneRef.current) {
-        headlinePlaneRef.current.style.transform = `translate3d(${(nx * 6).toFixed(2)}px, ${(ny * 4).toFixed(2)}px, 24px)`;
+        headlinePlaneRef.current.style.transform = `translate3d(${(nx * 5).toFixed(2)}px, ${(ny * 3).toFixed(2)}px, 0)`;
       }
     };
 
@@ -261,7 +261,7 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
       <div className="relative z-10 mx-auto flex w-full max-w-[1280px] flex-1 flex-col items-center justify-center py-6 text-center md:py-8 lg:items-start lg:text-left">
         <div
           ref={headlinePlaneRef}
-          className="hero-3d-plane flex flex-col items-center lg:max-w-[700px] lg:items-start xl:max-w-[760px]"
+          className="will-change-transform flex flex-col items-center lg:max-w-[700px] lg:items-start xl:max-w-[760px]"
         >
           <h1 className="font-display max-w-[1040px] text-[clamp(2.45rem,5.2vw,5.05rem)] font-extrabold leading-[0.95] tracking-[-0.04em] text-[var(--ink-primary)]">
             Engineering products teams{' '}
@@ -270,7 +270,7 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
               onClick={handlePillClick}
               aria-label={`Interactive keyword: ${current.word}. Activate to cycle engineering focus.`}
               style={{ transform: `rotate(${current.rotation}deg)` }}
-              className="mx-1 inline-flex items-center justify-center rounded-full bg-[var(--accent-cobalt)] px-5 pb-2 pt-1 font-bold text-white shadow-[var(--shadow-pill)] hover:scale-[1.03] hover:bg-[var(--accent-cobalt-hover)] active:scale-[0.98] sm:mx-2 sm:px-7 sm:pb-2.5 sm:pt-1"
+              className="relative z-10 mx-1 inline-flex items-center justify-center rounded-full bg-[var(--accent-cobalt)] px-5 pb-2 pt-1 font-bold text-white shadow-[var(--shadow-pill)] hover:scale-[1.03] hover:bg-[var(--accent-cobalt-hover)] active:scale-[0.98] sm:mx-2 sm:px-7 sm:pb-2.5 sm:pt-1"
             >
               {current.word}
             </button>{' '}
