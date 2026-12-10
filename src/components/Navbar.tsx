@@ -33,7 +33,7 @@ export function Navbar({ copied, scrolled, onCopyEmail, onNavigate }: NavbarProp
               e.preventDefault();
               handleNav('#work');
             }}
-            className="text-[15px] font-medium text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]"
+            className="text-[15px] font-medium text-[var(--ink-primary)]/85 hover:text-[var(--ink-primary)]"
           >
             Work
           </a>
@@ -43,7 +43,7 @@ export function Navbar({ copied, scrolled, onCopyEmail, onNavigate }: NavbarProp
               e.preventDefault();
               handleNav('#about');
             }}
-            className="text-[15px] font-medium text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]"
+            className="text-[15px] font-medium text-[var(--ink-primary)]/85 hover:text-[var(--ink-primary)]"
           >
             About
           </a>
