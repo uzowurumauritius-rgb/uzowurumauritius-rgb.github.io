@@ -264,7 +264,7 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
           className="will-change-transform flex flex-col items-center lg:max-w-[700px] lg:items-start xl:max-w-[760px]"
         >
           <h1 className="font-display max-w-[1040px] text-[clamp(2.45rem,5.2vw,5.05rem)] font-extrabold leading-[0.95] tracking-[-0.04em] text-[var(--ink-primary)]">
-            Engineering products teams{' '}
+            Software products teams{' '}
             <button
               type="button"
               onClick={handlePillClick}
