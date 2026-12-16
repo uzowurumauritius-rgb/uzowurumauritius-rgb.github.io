@@ -135,6 +135,14 @@ export function ApproachAndFooter({ copied, onCopyEmail }: ApproachAndFooterProp
               >
                 remotion-stage
               </a>
+              <a
+                href={PROFILE.logicstageWaitlistUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="font-medium hover:text-[var(--ink-primary)] hover:underline"
+              >
+                logicstage
+              </a>
               <span className="tabular-nums">{PROFILE.year}</span>
             </div>
           </div>

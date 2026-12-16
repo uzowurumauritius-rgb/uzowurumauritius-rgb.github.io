@@ -125,6 +125,17 @@ export function Navbar({ copied, scrolled, onCopyEmail, onNavigate }: NavbarProp
               <span className="text-[13px] font-normal text-[var(--ink-secondary)]">Open Source</span>
             </a>
             <a
+              href="#logicstage"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNav('#logicstage');
+              }}
+              className="flex min-h-[44px] items-center justify-between rounded-xl px-3 py-2 text-[16px] font-semibold text-[var(--ink-primary)] hover:bg-[var(--bg-subtle)]"
+            >
+              <span>LogicStage (In Progress)</span>
+              <span className="text-[13px] font-normal text-[var(--ink-secondary)]">Waitlist</span>
+            </a>
+            <a
               href="#about"
               onClick={(e) => {
                 e.preventDefault();

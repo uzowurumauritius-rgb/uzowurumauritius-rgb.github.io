@@ -7,6 +7,8 @@ export const PROFILE = {
   githubHandle: '@uzowurumauritius-rgb',
   yajayoUrl: 'https://yajayo.com/',
   remotionRepoUrl: 'https://github.com/uzowurumauritius-rgb/remotion-stage',
+  logicstageWaitlistUrl: 'https://uzowurumauritius-rgb.github.io/logicstage-waitlist/',
+  logicstagePlaylistUrl: 'https://youtube.com/playlist?list=PLYCRpGmAdK6Q&si=_RxhnqDmO38PyUd5',
   year: '2026',
 } as const;
 
@@ -368,5 +370,86 @@ export const ENGINEERING_PRINCIPLES = [
     body: 'Founders and engineering teams should be able to touch the math, scrub the timeline, and verify the repository — not parse buzzwords.',
   },
 ] as const;
+
+export interface LogicStageEvolutionItem {
+  id: 'edit-loop' | 'voice-sync' | 'runtime' | 'offline';
+  tabLabel: string;
+  bottleneck: string;
+  solution: string;
+  proofCode: string;
+}
+
+export const LOGICSTAGE_EVOLUTION: LogicStageEvolutionItem[] = [
+  {
+    id: 'edit-loop',
+    tabLabel: 'Click-to-Polish Editing',
+    bottleneck:
+      'Fixing one word or pause in Remotion Stage meant re-running CLI scripts and re-rendering the entire timeline.',
+    solution:
+      'Local desktop studio where clicking any word or pause adjusts timing without breaking downstream frames.',
+    proofCode: 'word_patch(idx) -> delta_frames -> local_reflow(0 breaks)',
+  },
+  {
+    id: 'voice-sync',
+    tabLabel: 'Own Voice + Neural TTS',
+    bottleneck:
+      'CLI skills leaned on synthetic TTS with manual re-alignment whenever narrating in your own voice.',
+    solution:
+      'Rust core with local Whisper voice alignment plus native edge-tts WebSocket synthesis for live voiceovers or instant neural audio.',
+    proofCode: 'mic.wav -> whisper_align() -> frame_cue_map[30fps]',
+  },
+  {
+    id: 'runtime',
+    tabLabel: 'Flutter + Rust + Embedded CEF',
+    bottleneck:
+      'Node and Remotion CLI setup friction plus Electron’s heavy memory footprint slowed everyday authoring.',
+    solution:
+      'Flutter Desktop UI talking over flutter_rust_bridge C-FFI to logicstage_core, serving @remotion/player from a token-gated 127.0.0.1 Rust server inside embedded Chrome 149 (CEF).',
+    proofCode: 'Flutter ⇄ FRB C-FFI ⇄ 127.0.0.1:0 (Rust) → CEF Player',
+  },
+  {
+    id: 'offline',
+    tabLabel: 'Offline Ownership & Pre-Flight',
+    bottleneck:
+      'Layout collisions went undetected until render time, and external cloud tools locked creators into subscriptions.',
+    solution:
+      'Local Windows, macOS & Linux studio with Ed25519 machine-bound licensing, zero-server AI connectors (CLI / BYOK / Copy-Paste), and pre-flight zero-overlap checks across 6 engines (16:9 & 9:16).',
+    proofCode: 'preflight_collide(stage_json) && ed25519_verify(local)',
+  },
+];
+
+export interface LogicStageBuildEpisode {
+  day: string;
+  duration: string;
+  title: string;
+  url: string;
+}
+
+export const LOGICSTAGE_BUILD_LOG: LogicStageBuildEpisode[] = [
+  {
+    day: 'Day 01',
+    duration: '01:47',
+    title: 'Can I Build a Professional Editor in 20 Days?',
+    url: 'https://www.youtube.com/watch?v=0bAa0aDk-oc',
+  },
+  {
+    day: 'Day 02',
+    duration: '01:50',
+    title: 'The Truth About Electron vs. Flutter + Rust',
+    url: 'https://www.youtube.com/watch?v=cJIXYYi6Eww',
+  },
+  {
+    day: 'Day 03',
+    duration: '01:50',
+    title: 'Why I Built My Own Rust Stage Server Day 3',
+    url: 'https://www.youtube.com/watch?v=bY-KcYVTrh4',
+  },
+  {
+    day: 'Day 04',
+    duration: '01:44',
+    title: 'I Embedded Chrome 149 in Flutter (Day 4)',
+    url: 'https://www.youtube.com/watch?v=Wa6wcVH-Gt4',
+  },
+];
 
 export const SITE_CREDITS = ['React 19', 'TypeScript', 'Tailwind CSS', 'GSAP', 'Lenis Scroll'] as const;

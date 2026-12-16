@@ -8,6 +8,7 @@ import { DisciplinesSection } from './components/DisciplinesSection';
 import { WorkInterlude } from './components/WorkInterlude';
 import { YajayoShowcase } from './components/YajayoShowcase';
 import { RemotionStageShowcase } from './components/RemotionStageShowcase';
+import { LogicStageWipShowcase } from './components/LogicStageWipShowcase';
 import { ApproachAndFooter } from './components/ApproachAndFooter';
 import { PROFILE } from './data/portfolio';
 
@@ -138,6 +139,7 @@ export default function App() {
         <WorkInterlude onNavigate={handleNavigate} />
         <YajayoShowcase />
         <RemotionStageShowcase />
+        <LogicStageWipShowcase />
       </main>
 
       <ApproachAndFooter copied={copied} onCopyEmail={handleCopyEmail} />

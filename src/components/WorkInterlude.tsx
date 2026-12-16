@@ -21,7 +21,7 @@ export function WorkInterlude({ onNavigate }: WorkInterludeProps) {
         </div>
 
         <p className="mt-6 text-[16px] font-medium text-[var(--ink-secondary)] sm:text-[18px]">
-          Two flagship systems — inspect both live below.
+          Two shipped systems and one active build in public — inspect live below.
         </p>
 
         <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
@@ -38,6 +38,14 @@ export function WorkInterlude({ onNavigate }: WorkInterludeProps) {
             className="min-h-[44px] rounded-full border border-[var(--border-warm-strong)] bg-[var(--bg-elevated)] px-6 py-2.5 text-[14px] font-semibold text-[var(--ink-primary)] hover:border-[var(--accent-cobalt)] hover:text-[var(--accent-cobalt)]"
           >
             Jump to Remotion Stage
+          </button>
+          <button
+            type="button"
+            onClick={() => onNavigate('#logicstage')}
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-[var(--border-warm-strong)] bg-[var(--bg-elevated)] px-6 py-2.5 text-[14px] font-semibold text-[var(--ink-primary)] hover:border-[var(--accent-cobalt)] hover:text-[var(--accent-cobalt)]"
+          >
+            <span className="h-2 w-2 rounded-full bg-[var(--accent-emerald)]" aria-hidden="true" />
+            <span>In Progress: LogicStage</span>
           </button>
         </div>
       </div>
