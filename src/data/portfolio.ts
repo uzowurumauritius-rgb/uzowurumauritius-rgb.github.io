@@ -15,7 +15,7 @@ export const PROFILE = {
 export interface HeroCycleState {
   word: string;
   rotation: number;
-  highlight: 'both' | 'yajayo' | 'remotion';
+  highlight: 'all' | 'yajayo' | 'remotion' | 'logicstage';
   note: string;
 }
 
@@ -23,7 +23,7 @@ export const HERO_CYCLE_STATES: HeroCycleState[] = [
   {
     word: 'click',
     rotation: -2,
-    highlight: 'both',
+    highlight: 'all',
     note: '',
   },
   {
@@ -39,10 +39,16 @@ export const HERO_CYCLE_STATES: HeroCycleState[] = [
     note: 'Remotion Stage compiles prompts into frame-synced 1080p SVG explainers with neural voiceovers.',
   },
   {
+    word: 'build',
+    rotation: 1.8,
+    highlight: 'logicstage',
+    note: 'LogicStage (Work in Progress) brings Flutter, Rust & embedded CEF to offline click-to-polish explainers.',
+  },
+  {
     word: 'ship',
     rotation: 2,
-    highlight: 'both',
-    note: 'End-to-end systems from PostgreSQL & FastAPI schemas to kinetic React and Vue interfaces.',
+    highlight: 'all',
+    note: 'End-to-end systems from PostgreSQL & FastAPI schemas to Flutter, Rust, and kinetic React interfaces.',
   },
 ];
 

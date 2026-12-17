@@ -205,8 +205,10 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
 
   const yajayoFocused = current.highlight === 'yajayo';
   const remotionFocused = current.highlight === 'remotion';
-  const yajayoDimmed = current.highlight === 'remotion';
-  const remotionDimmed = current.highlight === 'yajayo';
+  const logicstageFocused = current.highlight === 'logicstage';
+  const yajayoDimmed = current.highlight !== 'all' && !yajayoFocused;
+  const remotionDimmed = current.highlight !== 'all' && !remotionFocused;
+  const logicstageDimmed = current.highlight !== 'all' && !logicstageFocused;
 
   return (
     <section
@@ -277,14 +279,14 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
             and trust
           </h1>
 
-          <p className="mt-6 max-w-[540px] text-[17px] leading-[1.55] text-[var(--ink-primary)]/80 sm:text-[20px]">
-            {PROFILE.role}. Two deep, real-world systems — Kenyan wealth infrastructure and
-            open-source AI video synthesis.
+          <p className="mt-5 max-w-[540px] text-[17px] leading-[1.55] text-[var(--ink-primary)]/80 sm:text-[20px]">
+            {PROFILE.role}. Two shipped systems — Kenyan wealth infrastructure and open-source AI
+            video synthesis — plus LogicStage in active build.
           </p>
 
           <p
             aria-live="polite"
-            className={`mt-3 text-[14px] font-medium text-[var(--accent-cobalt)] transition-opacity ${
+            className={`mt-2.5 text-[14px] font-medium text-[var(--accent-cobalt)] transition-opacity ${
               current.note ? 'min-h-[22px] opacity-100' : 'sr-only'
             }`}
           >
@@ -293,7 +295,7 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
         </div>
 
         <div
-          className="mt-9 grid w-full max-w-[740px] grid-cols-1 gap-5 sm:grid-cols-2 md:mt-10 md:gap-6 xl:max-w-[780px]"
+          className="mt-7 grid w-full max-w-[740px] grid-cols-1 gap-4 sm:grid-cols-2 md:mt-8 md:gap-5 xl:max-w-[780px]"
           style={{ perspective: '1100px' } as CSSProperties}
         >
           <button
@@ -301,7 +303,7 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
             onClick={() => onNavigate('#yajayo')}
             onPointerMove={handleCardPointerMove}
             onPointerLeave={handleCardPointerLeave}
-            className={`hero-tilt-card group flex min-h-[212px] flex-col justify-between rounded-[24px] border border-[var(--border-dark)] bg-[var(--bg-stage)]/92 p-6 text-left text-[var(--ink-on-dark)] shadow-[var(--shadow-studio)] backdrop-blur-md hover:shadow-[var(--shadow-studio-hover)] sm:p-7 ${
+            className={`hero-tilt-card group flex min-h-[176px] flex-col justify-between rounded-[24px] border border-[var(--border-dark)] bg-[var(--bg-stage)]/92 p-5 text-left text-[var(--ink-on-dark)] shadow-[var(--shadow-studio)] backdrop-blur-md hover:shadow-[var(--shadow-studio-hover)] sm:p-6 ${
               yajayoFocused
                 ? 'ring-2 ring-[var(--accent-cobalt)]'
                 : yajayoDimmed
@@ -318,11 +320,11 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
               />
             </div>
 
-            <div className="hero-tilt-depth mt-8">
-              <div className="font-display text-[28px] font-bold tracking-[-0.03em] text-white sm:text-[31px]">
+            <div className="hero-tilt-depth mt-6">
+              <div className="font-display text-[26px] font-bold tracking-[-0.03em] text-white sm:text-[29px]">
                 Yajayo
               </div>
-              <p className="mt-1.5 text-[15px] leading-[1.45] text-[var(--ink-on-dark-muted)]">
+              <p className="mt-1 text-[14.5px] leading-[1.45] text-[var(--ink-on-dark-muted)]">
                 Kenya-first wealth tracking, CBK bond net-yield math, and household projections.
               </p>
             </div>
@@ -333,7 +335,7 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
             onClick={() => onNavigate('#remotion-stage')}
             onPointerMove={handleCardPointerMove}
             onPointerLeave={handleCardPointerLeave}
-            className={`hero-tilt-card group flex min-h-[212px] flex-col justify-between rounded-[24px] border border-[var(--border-warm)] bg-[var(--bg-elevated)]/90 p-6 text-left text-[var(--ink-primary)] shadow-[var(--shadow-studio)] backdrop-blur-md hover:shadow-[var(--shadow-studio-hover)] sm:p-7 ${
+            className={`hero-tilt-card group flex min-h-[176px] flex-col justify-between rounded-[24px] border border-[var(--border-warm)] bg-[var(--bg-elevated)]/90 p-5 text-left text-[var(--ink-primary)] shadow-[var(--shadow-studio)] backdrop-blur-md hover:shadow-[var(--shadow-studio-hover)] sm:p-6 ${
               remotionFocused
                 ? 'ring-2 ring-[var(--accent-cobalt)]'
                 : remotionDimmed
@@ -350,13 +352,49 @@ export function Hero({ onNavigate, onCopyEmail }: HeroProps) {
               />
             </div>
 
-            <div className="hero-tilt-depth mt-8">
-              <div className="font-display text-[28px] font-bold tracking-[-0.03em] text-[var(--ink-primary)] sm:text-[31px]">
+            <div className="hero-tilt-depth mt-6">
+              <div className="font-display text-[26px] font-bold tracking-[-0.03em] text-[var(--ink-primary)] sm:text-[29px]">
                 Remotion Stage
               </div>
-              <p className="mt-1.5 text-[15px] leading-[1.45] text-[var(--ink-secondary)]">
+              <p className="mt-1 text-[14.5px] leading-[1.45] text-[var(--ink-secondary)]">
                 Frame-synced 1080p Remotion animated explainers across code, math, and physics.
               </p>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => onNavigate('#logicstage')}
+            onPointerMove={handleCardPointerMove}
+            onPointerLeave={handleCardPointerLeave}
+            className={`hero-tilt-card group flex min-h-[104px] flex-col justify-between gap-3 rounded-[24px] border border-[var(--border-warm-strong)] bg-[var(--bg-warm)]/90 px-5 py-4 text-left text-[var(--ink-primary)] shadow-[var(--shadow-studio)] backdrop-blur-md hover:shadow-[var(--shadow-studio-hover)] sm:col-span-2 sm:flex-row sm:items-center sm:px-6 sm:py-5 ${
+              logicstageFocused
+                ? 'ring-2 ring-[var(--accent-cobalt)]'
+                : logicstageDimmed
+                  ? 'opacity-65'
+                  : 'opacity-100'
+            }`}
+          >
+            <span className="hero-tilt-glare" aria-hidden="true" />
+            <div className="hero-tilt-depth min-w-0">
+              <div className="flex items-center gap-2 text-[13px] font-medium text-[var(--ink-secondary)]">
+                <span className="h-2 w-2 shrink-0 rounded-full bg-[var(--accent-emerald)]" aria-hidden="true" />
+                <span>Work in Progress · Phase 01 / 10 · Flutter + Rust + CEF</span>
+              </div>
+              <div className="mt-1.5 font-display text-[24px] font-bold tracking-[-0.03em] text-[var(--ink-primary)] sm:text-[26px]">
+                LogicStage
+              </div>
+              <p className="mt-1 text-[14.5px] leading-[1.45] text-[var(--ink-secondary)]">
+                Offline desktop explainer studio derived from Remotion Stage bottlenecks.
+              </p>
+            </div>
+
+            <div className="hero-tilt-depth flex shrink-0 items-center gap-1.5 text-[13px] font-semibold text-[var(--ink-secondary)] group-hover:text-[var(--accent-cobalt)]">
+              <span>In progress</span>
+              <ArrowUpRight
+                className="h-4 w-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[var(--accent-cobalt)]"
+                aria-hidden="true"
+              />
             </div>
           </button>
         </div>
